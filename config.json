@@ -1,0 +1,238 @@
+{
+  "site_url": "https://itzhakg613.github.io/ein-al-turkia/",
+  "keep_days": 30,
+  "site_days": 7,
+  "max_items": 8000,
+  "site_max_items": 1500,
+  "block_sources": [],
+  "translate": {
+    "enabled": true,
+    "max_items_per_run": 200,
+    "max_seconds": 600
+  },
+  "alerts": {
+    "enabled": true,
+    "min_severity": 3,
+    "max_per_run": 5,
+    "max_per_day": 15,
+    "languages": [
+      "he",
+      "fr"
+    ]
+  },
+  "feeds": [
+    {
+      "name": "Google News TR – dirigeants",
+      "url": "https://news.google.com/rss/search?q=%28%C4%B0srail+OR+Siyonist+OR+Kud%C3%BCs+OR+Netanyahu%29+%28Erdo%C4%9Fan+OR+Bah%C3%A7eli+OR+Fidan+OR+%22Ya%C5%9Far+G%C3%BCler%22+OR+%22%C4%B0brahim+Kal%C4%B1n%22+OR+Kurtulmu%C5%9F+OR+Erbakan%29+when%3A1d&hl=tr&gl=TR&ceid=TR:tr",
+      "lang": "tr",
+      "cat": "rhetoric"
+    },
+    {
+      "name": "Google News TR – Kudüs",
+      "url": "https://news.google.com/rss/search?q=Kud%C3%BCs+%28fetih+OR+fethi+OR+fethedece%C4%9Fiz+OR+kurtaraca%C4%9F%C4%B1z+OR+%22%C3%B6zg%C3%BCr+Kud%C3%BCs%22%29+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
+      "lang": "tr",
+      "cat": "rhetoric"
+    },
+    {
+      "name": "Google News TR – askeri",
+      "url": "https://news.google.com/rss/search?q=%28%C4%B0srail+OR+Suriye+OR+%22Do%C4%9Fu+Akdeniz%22%29+%28TSK+OR+%22T%C3%BCrk+askeri%22+OR+S%C4%B0HA+OR+%22hava+savunma%22+OR+donanma+OR+tatbikat+OR+konu%C5%9Fland%C4%B1+OR+%22askeri+%C3%BCs%22%29+when%3A1d&hl=tr&gl=TR&ceid=TR:tr",
+      "lang": "tr",
+      "cat": "military"
+    },
+    {
+      "name": "Google News TR – adımlar",
+      "url": "https://news.google.com/rss/search?q=%C4%B0srail+%28T%C3%BCrkiye+OR+Ankara%29+%28ticaret+OR+ambargo+OR+boykot+OR+%22hava+sahas%C4%B1%22+OR+liman+OR+b%C3%BCy%C3%BCkel%C3%A7i+OR+%22yakalama+karar%C4%B1%22+OR+filo+OR+casus+OR+MOSSAD+OR+Hamas%29+when%3A1d&hl=tr&gl=TR&ceid=TR:tr",
+      "lang": "tr",
+      "cat": "hostile"
+    },
+    {
+      "name": "Google News EN – threats",
+      "url": "https://news.google.com/rss/search?q=%28Turkey+OR+T%C3%BCrkiye+OR+Erdogan+OR+Bahceli+OR+Fidan%29+Israel+%28threat+OR+threatens+OR+war+OR+conquer+OR+Jerusalem+OR+%22Al-Aqsa%22+OR+Zionist%29+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "lang": "en",
+      "cat": "rhetoric"
+    },
+    {
+      "name": "Google News EN – military",
+      "url": "https://news.google.com/rss/search?q=Turkish+%28troops+OR+military+OR+base+OR+%22air+defense%22+OR+navy+OR+drones+OR+deployment%29+%28Syria+OR+Israel+OR+%22Eastern+Mediterranean%22+OR+Cyprus%29+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "lang": "en",
+      "cat": "military"
+    },
+    {
+      "name": "Google News EN – hostile acts",
+      "url": "https://news.google.com/rss/search?q=%28Turkey+OR+T%C3%BCrkiye+OR+Erdogan%29+Israel+%28trade+OR+boycott+OR+embargo+OR+airspace+OR+ports+OR+ambassador+OR+%22arrest+warrant%22+OR+flotilla+OR+Hamas+OR+Mossad+OR+spies%29+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+      "lang": "en",
+      "cat": "hostile"
+    },
+    {
+      "name": "Google News HE – טורקיה",
+      "url": "https://news.google.com/rss/search?q=%28%D7%98%D7%95%D7%A8%D7%A7%D7%99%D7%94+OR+%D7%90%D7%A8%D7%93%D7%95%D7%90%D7%9F+OR+%D7%98%D7%95%D7%A8%D7%A7%D7%99+OR+%D7%90%D7%A0%D7%A7%D7%A8%D7%94%29+when%3A1d&hl=he&gl=IL&ceid=IL:he",
+      "lang": "he"
+    },
+    {
+      "name": "Google News FR – Turquie",
+      "url": "https://news.google.com/rss/search?q=%28Turquie+OR+Erdogan+OR+turc%29+%28Isra%C3%ABl+OR+J%C3%A9rusalem%29+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+      "lang": "fr"
+    },
+    {
+      "name": "Google News AR – تركيا",
+      "url": "https://news.google.com/rss/search?q=%28%D8%AA%D8%B1%D9%83%D9%8A%D8%A7+OR+%D8%A3%D8%B1%D8%AF%D9%88%D8%BA%D8%A7%D9%86%29+%28%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84+OR+%D8%A7%D9%84%D9%82%D8%AF%D8%B3%29+when%3A1d&hl=ar&gl=SA&ceid=SA:ar",
+      "lang": "ar"
+    },
+    {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+      "lang": "tr",
+      "bias": "state"
+    },
+    {
+      "name": "Anadolu Agency (EN)",
+      "url": "https://www.aa.com.tr/en/rss/default?cat=guncel",
+      "lang": "en",
+      "bias": "state"
+    },
+    {
+      "name": "TRT Haber",
+      "url": "https://www.trthaber.com/sondakika.rss",
+      "lang": "tr",
+      "bias": "state"
+    },
+    {
+      "name": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/rss/anasayfa",
+      "lang": "tr"
+    },
+    {
+      "name": "Hürriyet Dünya",
+      "url": "https://www.hurriyet.com.tr/rss/dunya",
+      "lang": "tr"
+    },
+    {
+      "name": "Sabah",
+      "url": "https://www.sabah.com.tr/rss/anasayfa.xml",
+      "lang": "tr",
+      "bias": "state"
+    },
+    {
+      "name": "Sabah Dünya",
+      "url": "https://www.sabah.com.tr/rss/dunya.xml",
+      "lang": "tr",
+      "bias": "state"
+    },
+    {
+      "name": "Yeni Şafak",
+      "url": "https://www.yenisafak.com/rss",
+      "lang": "tr",
+      "bias": "state"
+    },
+    {
+      "name": "Milliyet Dünya",
+      "url": "https://www.milliyet.com.tr/rss/rssnew/dunyarss.xml",
+      "lang": "tr"
+    },
+    {
+      "name": "CNN Türk",
+      "url": "https://www.cnnturk.com/feed/rss/all/news",
+      "lang": "tr"
+    },
+    {
+      "name": "NTV Dünya",
+      "url": "https://www.ntv.com.tr/dunya.rss",
+      "lang": "tr"
+    },
+    {
+      "name": "Cumhuriyet",
+      "url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
+      "lang": "tr"
+    },
+    {
+      "name": "Hürriyet Daily News",
+      "url": "https://www.hurriyetdailynews.com/rss",
+      "lang": "en"
+    },
+    {
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/feed/",
+      "lang": "en"
+    },
+    {
+      "name": "Jerusalem Post",
+      "url": "https://rss.jpost.com/rss/rssfeedsfrontpage.aspx",
+      "lang": "en"
+    },
+    {
+      "name": "JNS",
+      "url": "https://www.jns.org/feed/",
+      "lang": "en"
+    },
+    {
+      "name": "Israel Hayom",
+      "url": "https://www.israelhayom.com/feed/",
+      "lang": "en"
+    },
+    {
+      "name": "ynet",
+      "url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
+      "lang": "he"
+    },
+    {
+      "name": "ערוץ 7",
+      "url": "https://www.inn.co.il/Rss.aspx",
+      "lang": "he"
+    },
+    {
+      "name": "ישראל היום",
+      "url": "https://www.israelhayom.co.il/rss.xml",
+      "lang": "he"
+    },
+    {
+      "name": "Alma Center",
+      "url": "https://israel-alma.org/feed/",
+      "lang": "en"
+    },
+    {
+      "name": "JForum",
+      "url": "https://www.jforum.fr/feed",
+      "lang": "fr"
+    }
+  ],
+  "state_sources": [
+    "Anadolu Ajansı",
+    "Anadolu Agency",
+    "AA",
+    "TRT Haber",
+    "TRT World",
+    "TRT",
+    "Sabah",
+    "Daily Sabah",
+    "Yeni Şafak",
+    "Yeni Safak",
+    "A Haber",
+    "Star Gazetesi",
+    "Türkiye Gazetesi",
+    "Akşam",
+    "Haber7",
+    "Milliyet",
+    "Hürriyet",
+    "CNN Türk"
+  ],
+  "hostile_sources": [
+    "Yeni Akit",
+    "Akit",
+    "Milli Gazete",
+    "İHH",
+    "Al Mayadeen",
+    "Al-Manar",
+    "Tasnim"
+  ],
+  "x": {
+    "enabled": false,
+    "min_severity": 3,
+    "max_posts_per_run": 3,
+    "max_posts_per_day": 12,
+    "max_age_hours": 6,
+    "include_link": false,
+    "hashtags": "#טורקיה",
+    "daily_digest": true,
+    "daily_digest_hour_israel": 20
+  }
+}
