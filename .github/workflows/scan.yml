@@ -1,0 +1,95 @@
+name: סריקה והתראות
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # every 30 minutes
+  workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "Send a test notification to the phone"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths-ignore: ["site/data/**", "state/**", "site/feed*.xml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test notification
+        if: ${{ inputs.test_alert }}
+        run: python scripts/notify.py --test
+
+      - name: Collect news
+        run: python scripts/fetch.py
+
+      - name: Cache translation models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/hm-argos
+          key: argos-models-tr-6lang-v1
+
+      - name: Translate titles
+        run: |
+          pip install --quiet ctranslate2 sentencepiece
+          python scripts/translate.py
+
+      - name: Alerts
+        run: python scripts/notify.py
+
+      - name: Post to X (only if enabled in config.json and X secrets are set)
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+        run: python scripts/post_x.py
+
+      - name: RSS feeds
+        run: python scripts/feed.py
+
+      - name: Save data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data site/feed.xml site/feed-grave.xml state
+          git diff --cached --quiet || git commit -m "עדכון"
+          for i in 1 2 3; do
+            git push && break
+            git pull --rebase -X theirs origin main
+          done
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
