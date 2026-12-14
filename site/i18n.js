@@ -268,7 +268,7 @@ window.I18N = {
    "כל אירוע (קבוצת דיווחים על אותו דבר) מקבל נקודות: חמור 12, בינוני 4, מעקב 1.",
    "כפול לפי הסוג: צבאי ×1.5, צעד עוין ×1.3, הצהרה ×1, כללי ×0.5. מנהיג בשמו (ארדואן, בהצ'לי, פידאן…) ×1.3.",
    "תפוצה: כל מקור נוסף שמדווח מוסיף 15% (עד 6 מקורות נוספים).",
-   "נקודות היום הופכות למדד 0–100: מדד = 100 × (1 − e^(−נקודות/80)). 0–19 נמוך · 20–39 מתון · 40–59 מוגבר · 60–79 גבוה · 80+ חמור.",
+   "נקודות היום הופכות למדד 0–100: מדד = 100 × (1 − e^(−נקודות/200)). 0–19 נמוך · 20–39 מתון · 40–59 מוגבר · 60–79 גבוה · 80+ חמור.",
    "השיטה קבועה כדי שאפשר יהיה להשוות לאורך זמן. ימים שעברו נשמרים לתמיד; רק 28 הימים האחרונים מחושבים מחדש בכל סריקה."
   ],
   "idxSince": "המדידה החלה ב-{d}. המדד נבנה מיום ליום.",
@@ -492,7 +492,7 @@ window.I18N = {
    "Each event (a group of reports on the same thing) earns points: serious 12, medium 4, watch 1.",
    "Multiplied by type: military ×1.5, hostile act ×1.3, statement ×1, other ×0.5. A named leader (Erdoğan, Bahçeli, Fidan…) ×1.3.",
    "Reach: each extra source reporting it adds 15% (up to 6 extra sources).",
-   "A day's points become a 0–100 index: index = 100 × (1 − e^(−points/80)). 0–19 low · 20–39 moderate · 40–59 elevated · 60–79 high · 80+ severe.",
+   "A day's points become a 0–100 index: index = 100 × (1 − e^(−points/200)). 0–19 low · 20–39 moderate · 40–59 elevated · 60–79 high · 80+ severe.",
    "The method is fixed so the index can be compared over time. Past days are kept forever; only the last 28 days are recomputed at each scan."
   ],
   "idxSince": "Measurement started on {d}. The index builds up day by day.",
@@ -716,7 +716,7 @@ window.I18N = {
    "Chaque événement (groupe d'articles sur la même chose) rapporte des points : grave 12, moyen 4, suivi 1.",
    "Multiplié selon le type : militaire ×1,5, acte hostile ×1,3, déclaration ×1, divers ×0,5. Un dirigeant nommé (Erdoğan, Bahçeli, Fidan…) ×1,3.",
    "Écho : chaque source supplémentaire qui en parle ajoute 15 % (jusqu'à 6 sources de plus).",
-   "Les points du jour donnent un indice de 0 à 100 : indice = 100 × (1 − e^(−points/80)). 0–19 faible · 20–39 modéré · 40–59 élevé · 60–79 haut · 80+ grave.",
+   "Les points du jour donnent un indice de 0 à 100 : indice = 100 × (1 − e^(−points/200)). 0–19 faible · 20–39 modéré · 40–59 élevé · 60–79 haut · 80+ grave.",
    "La méthode est fixe pour pouvoir comparer dans le temps. Les jours passés sont gardés pour toujours ; seuls les 28 derniers jours sont recalculés à chaque scan."
   ],
   "idxSince": "Mesure commencée le {d}. L'indice se construit jour après jour.",
@@ -940,7 +940,7 @@ window.I18N = {
    "Cada evento (grupo de noticias sobre lo mismo) suma puntos: grave 12, medio 4, seguimiento 1.",
    "Multiplicado por tipo: militar ×1,5, acto hostil ×1,3, declaración ×1, otros ×0,5. Un líder nombrado (Erdoğan, Bahçeli, Fidan…) ×1,3.",
    "Difusión: cada fuente adicional suma un 15 % (hasta 6 fuentes más).",
-   "Los puntos del día dan un índice de 0 a 100: índice = 100 × (1 − e^(−puntos/80)). 0–19 bajo · 20–39 moderado · 40–59 elevado · 60–79 alto · 80+ grave.",
+   "Los puntos del día dan un índice de 0 a 100: índice = 100 × (1 − e^(−puntos/200)). 0–19 bajo · 20–39 moderado · 40–59 elevado · 60–79 alto · 80+ grave.",
    "El método es fijo para poder comparar en el tiempo. Los días pasados se guardan para siempre; solo los últimos 28 días se recalculan en cada escaneo."
   ],
   "idxSince": "La medición empezó el {d}. El índice se construye día a día.",
@@ -1164,7 +1164,7 @@ window.I18N = {
    "Cada evento (grupo de notícias sobre a mesma coisa) soma pontos: grave 12, médio 4, acompanhamento 1.",
    "Multiplicado pelo tipo: militar ×1,5, ato hostil ×1,3, declaração ×1, outros ×0,5. Um líder citado (Erdoğan, Bahçeli, Fidan…) ×1,3.",
    "Repercussão: cada fonte a mais soma 15% (até 6 fontes a mais).",
-   "Os pontos do dia viram um índice de 0 a 100: índice = 100 × (1 − e^(−pontos/80)). 0–19 baixo · 20–39 moderado · 40–59 elevado · 60–79 alto · 80+ grave.",
+   "Os pontos do dia viram um índice de 0 a 100: índice = 100 × (1 − e^(−pontos/200)). 0–19 baixo · 20–39 moderado · 40–59 elevado · 60–79 alto · 80+ grave.",
    "O método é fixo para permitir comparar ao longo do tempo. Os dias passados ficam guardados para sempre; só os últimos 28 dias são recalculados a cada varredura."
   ],
   "idxSince": "A medição começou em {d}. O índice se forma dia a dia.",
@@ -1388,7 +1388,7 @@ window.I18N = {
    "Каждое событие (группа сообщений об одном и том же) даёт баллы: серьёзно 12, средне 4, наблюдение 1.",
    "Умножается по типу: армия ×1,5, враждебный шаг ×1,3, заявление ×1, прочее ×0,5. Названный лидер (Эрдоган, Бахчели, Фидан…) ×1,3.",
    "Охват: каждый дополнительный источник добавляет 15% (до 6 дополнительных).",
-   "Баллы за день превращаются в индекс 0–100: индекс = 100 × (1 − e^(−баллы/80)). 0–19 низкий · 20–39 умеренный · 40–59 повышенный · 60–79 высокий · 80+ критический.",
+   "Баллы за день превращаются в индекс 0–100: индекс = 100 × (1 − e^(−баллы/200)). 0–19 низкий · 20–39 умеренный · 40–59 повышенный · 60–79 высокий · 80+ критический.",
    "Метод зафиксирован, чтобы можно было сравнивать во времени. Прошлые дни хранятся навсегда; при каждом сканировании пересчитываются только последние 28 дней."
   ],
   "idxSince": "Измерения начаты {d}. Индекс накапливается день за днём.",
