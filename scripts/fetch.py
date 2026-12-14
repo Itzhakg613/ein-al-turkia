@@ -235,7 +235,7 @@ METHOD = "v1"
 W_SEV = {1: 1, 2: 4, 3: 12}
 W_CAT = {"military": 1.5, "hostile": 1.3, "rhetoric": 1.0, "other": 0.5}
 W_LEADER = 1.3           # a named leader (Erdoğan, Bahçeli, Fidan…) weighs more than an anonymous voice
-K_INDEX = 80             # index = 100 × (1 − e^(−points / K))
+K_INDEX = 200            # index = 100 × (1 − e^(−points / K))
 
 
 def event_points(sev, cat, has_leader, n_sources):
